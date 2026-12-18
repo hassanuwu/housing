@@ -62,8 +62,8 @@ Houses that could be the same one advertised twice always stay on the same side 
 ## Run it
 
 ```bash
-git clone https://github.com/hassanuwu/bahria-town-house-price-prediction.git
-cd bahria-town-house-price-prediction
+git clone https://github.com/hassanuwu/housing.git
+cd housing
 pip install -r requirements.txt
 jupyter notebook HousePrice_Prediction.ipynb
 ```
